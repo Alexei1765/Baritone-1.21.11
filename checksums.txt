@@ -1,0 +1,12 @@
+1e93a1febeb1bb4af31f2f6a41672bd5ed4e37a0  baritone-unoptimized-fabric-1.15.0-7-g775f4ca9.jar
+250298931968a459f226e78e9b87528cad33fbec  baritone-unoptimized-forge-1.15.0-7-g775f4ca9.jar
+3207ae0448883ca8ae21053ba1b0feaf4413b3a2  baritone-standalone-fabric-1.15.0-7-g775f4ca9.jar
+3d06e9d84849727e33ad57e9d3d35f649515624f  baritone-standalone-neoforge-1.15.0-7-g775f4ca9.jar
+ff7a10e34500d1fa9f24067e812ec7c823b56d39  baritone-api-forge-1.15.0-7-g775f4ca9.jar
+b86aef05bb06915aadb40dae86e0f14bc520ba71  baritone-api-fabric-1.15.0-7-g775f4ca9.jar
+10b9670eb9cae5aec841339e1a965c840427d9ad  baritone-api-neoforge-1.15.0-7-g775f4ca9.jar
+09237ff39e084c5a635c45070b97cc2e2d919729  baritone-api-1.15.0-7-g775f4ca9.jar
+3d60fc364b815cc30bab8cd2becdc301a22d8aa0  baritone-standalone-forge-1.15.0-7-g775f4ca9.jar
+8cc9b343005ad4a06b8fb32220bba3675c45effa  baritone-unoptimized-1.15.0-7-g775f4ca9.jar
+9022389673d478e45a3d94e311fb84a46a22911a  baritone-unoptimized-neoforge-1.15.0-7-g775f4ca9.jar
+26d4697bf275609bf35f80aa4769d8ea466ace05  baritone-standalone-1.15.0-7-g775f4ca9.jar
